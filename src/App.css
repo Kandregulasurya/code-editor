@@ -1,0 +1,79 @@
+/* =====================
+   GLOBAL STYLES
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #020617;
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+/* =====================
+   RESPONSIVE DESIGN
+===================== */
+
+/* 🔹 Tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+  .editors {
+    flex-direction: column;
+    height: 55vh;
+  }
+
+  .editor-box {
+    border-right: none;
+    border-bottom: 1px solid #1e293b;
+  }
+
+  .output {
+    height: 40vh;
+  }
+}
+
+/* 🔹 Mobile (≤ 768px) */
+@media (max-width: 768px) {
+  header {
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+
+  header button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  .editors {
+    height: 60vh;
+  }
+
+  .editor-title {
+    font-size: 13px;
+  }
+
+  .output {
+    height: 35vh;
+  }
+}
+
+/* 🔹 Small Mobile (≤ 480px) */
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .editors {
+    height: 65vh;
+  }
+
+  .output {
+    height: 30vh;
+  }
+}

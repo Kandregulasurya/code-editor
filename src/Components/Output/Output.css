@@ -1,0 +1,21 @@
+/* =====================
+   OUTPUT SECTION
+===================== */
+.output {
+  height: 45vh;
+  background: white;
+}
+
+.output-title {
+  background: #020617;
+  color: #38bdf8;
+  padding: 8px;
+  font-weight: bold;
+  border-bottom: 1px solid #1e293b;
+}
+
+iframe {
+  width: 100%;
+  height: calc(100% - 35px);
+  border: none;
+}

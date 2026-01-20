@@ -1,0 +1,66 @@
+/* =====================
+   HEADER
+===================== */
+header {
+  background: #020617;
+  color: #38bdf8;
+  padding: 10px 15px;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1e293b;
+}
+
+header button {
+  background: #38bdf8;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* =====================
+   THEME TOGGLE ANIMATION
+===================== */
+
+header button.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: 
+    transform 0.2s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+header button.theme-toggle:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+}
+
+/* Click / tap effect */
+header button.theme-toggle:active {
+  transform: scale(0.9);
+}
+
+/* Icon animation */
+header button .icon {
+  font-size: 22px;
+  display: inline-block;
+  transition: 
+    transform 0.5s ease,
+    opacity 0.3s ease;
+}
+
+/* Rotate icon when theme changes */
+header button.vs-dark .icon {
+  transform: rotate(180deg) scale(1.1);
+}
+
+header button.light .icon {
+  transform: rotate(0deg) scale(1);
+}

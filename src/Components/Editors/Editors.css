@@ -1,0 +1,46 @@
+.editors {
+  display: flex;
+  height: 45vh;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* Editor container */
+.editor-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #1e293b;
+  min-height: 0; /* VERY IMPORTANT for scroll */
+}
+
+/* Editor title */
+.editor-title {
+  background: #020617;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* Monaco editor wrapper */
+.editor-box > div {
+  flex: 1;
+  min-height: 0;
+}
+
+/* ============================= */
+/* 📱 MOBILE VIEW FIX */
+/* ============================= */
+@media (max-width: 768px) {
+  .editors {
+    flex-direction: column;   /* stack editors vertically */
+    height: auto;             /* allow scrolling */
+  }
+
+  .editor-box {
+    height: 40vh;             /* each editor scrolls */
+    border-right: none;
+    border-bottom: 1px solid #1e293b;
+  }
+}
