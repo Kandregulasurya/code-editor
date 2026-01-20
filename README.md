@@ -1,16 +1,75 @@
-# React + Vite
+# 🧑‍💻 Code Editor – Online Web Code Editor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **online code editor** built using **React + Vite**, inspired by platforms like CodePen.  
+This editor allows users to write and preview **HTML, CSS, and JavaScript** code in real time with a clean UI and theme support.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+🔗 https://kandregulasurya.github.io/code-editor/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📌 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 📝 Live HTML, CSS, and JavaScript editor
+- ⚡ Instant preview/output
+- 🌙 Dark & Light theme toggle
+- 🎨 Monaco Editor integration (VS Code–like experience)
+- 📱 Responsive design (Desktop & Mobile)
+- 🧩 Modular and clean component structure
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js
+- **Build Tool:** Vite
+- **Editor:** Monaco Editor
+- **Styling:** CSS
+- **Deployment:** GitHub Pages
+
+---
+
+## 📂 Project Structure
+code-editor/
+│
+├── public/
+├── src/
+│ ├── components/
+│ │ ├── CodeEditor/
+│ │ ├── Editors/
+│ │ ├── Header/
+│ │ └── Preview/
+│ │
+│ ├── App.jsx
+│ ├── main.jsx
+│ └── index.css
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+
+
+---
+
+
+⭐ Support
+
+If you like this project:
+
+ • ⭐ Star the repository
+
+ • 🍴 Fork it
+
+ • 🧑‍💻 Use it in your portfolio
+
+ 👨‍💻 Author
+
+Surya Kandregula
+
+• GitHub: https://github.com/Kandregulasurya
+
+• LinkedIn: https://www.linkedin.com/in/surya-kandregula 
